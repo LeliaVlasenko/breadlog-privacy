@@ -1,140 +1,430 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BreadLog — Privacy Policy</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: Georgia, serif;
-    background: #F5F0E8;
-    color: #2C1A0E;
-    line-height: 1.8;
-    padding: 40px 20px;
-  }
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    background: #FDF8F2;
-    border-radius: 16px;
-    padding: 48px;
-    border: 1px solid #E0D4C0;
-  }
-  .logo {
-    text-align: center;
-    margin-bottom: 40px;
-  }
-  .logo h1 {
-    font-size: 2.2rem;
-    font-weight: 700;
-    color: #2C1A0E;
-    letter-spacing: 4px;
-  }
-  .logo p {
-    font-size: 0.9rem;
-    color: #C4943A;
-    letter-spacing: 2px;
-    margin-top: 4px;
-  }
-  .divider {
-    width: 60px;
-    height: 2px;
-    background: #C4943A;
-    margin: 20px auto;
-  }
-  h2 {
-    font-size: 1.2rem;
-    font-weight: 700;
-    color: #2C1A0E;
-    margin: 32px 0 12px;
-    padding-bottom: 6px;
-    border-bottom: 1px solid #E0D4C0;
-  }
-  p { margin-bottom: 12px; color: #4A3020; }
-  ul { padding-left: 24px; margin-bottom: 12px; }
-  li { margin-bottom: 6px; color: #4A3020; }
-  .effective {
-    font-size: 0.85rem;
-    color: #9A7C5E;
-    text-align: center;
-    margin-bottom: 32px;
-  }
-  .contact {
-    background: #F2E8D9;
-    border-radius: 10px;
-    padding: 20px 24px;
-    margin-top: 32px;
-    border: 1px solid #E0D4C0;
-  }
-  .contact p { margin: 0; }
-  footer {
-    text-align: center;
-    margin-top: 40px;
-    font-size: 0.8rem;
-    color: #B5997A;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BreadLog — Privacy Policy</title>
+  <meta name="description" content="BreadLog Privacy Policy. Learn how BreadLog handles your data — spoiler: it all stays on your device.">
+  <style>
+    :root {
+      --bread-brown: #2b1a0d;
+      --bread-warm: #fdf7e8;
+      --bread-tan: #e8dbc9;
+      --bread-surface: #fffcf5;
+      --bread-chrome: #f7efe0;
+      --bread-divider: #e0d1bd;
+      --bread-gold: #c4993d;
+      --bread-green: #598a4a;
+      --text-primary: #2b1a0d;
+      --text-secondary: #664a2e;
+      --text-muted: #786147;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bread-brown: #f0e3cf;
+        --bread-warm: #141210;
+        --bread-tan: #47403a;
+        --bread-surface: #26221c;
+        --bread-chrome: #322c26;
+        --bread-divider: #51463c;
+        --bread-gold: #e0b861;
+        --bread-green: #94c580;
+        --text-primary: #f5ebda;
+        --text-secondary: #e0d1bd;
+        --text-muted: #c7b6a1;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bread-warm);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .logo {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, var(--bread-gold) 0%, #a67a2c 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 44px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(43, 26, 13, 0.12);
+    }
+
+    h1 {
+      font-family: "New York", "Georgia", "Times New Roman", serif;
+      font-size: 34px;
+      line-height: 1.15;
+      margin: 0 0 8px;
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin: 24px 0 32px;
+    }
+
+    .lang-switch button {
+      background: var(--bread-surface);
+      border: 1.5px solid var(--bread-divider);
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+
+    .lang-switch button:hover {
+      border-color: var(--bread-gold);
+      color: var(--text-primary);
+    }
+
+    .lang-switch button.active {
+      background: var(--bread-brown);
+      color: var(--bread-warm);
+      border-color: var(--bread-brown);
+    }
+
+    .card {
+      background: var(--bread-surface);
+      border: 1px solid var(--bread-tan);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 12px rgba(43, 26, 13, 0.04);
+    }
+
+    .card h2 {
+      font-family: "New York", "Georgia", serif;
+      font-size: 22px;
+      margin: 0 0 12px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card h2 .icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(196, 153, 61, 0.15);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .card p, .card li {
+      color: var(--text-secondary);
+      margin: 8px 0;
+    }
+
+    .card ul {
+      padding-left: 22px;
+      margin: 8px 0;
+    }
+
+    .card ul li::marker {
+      color: var(--bread-gold);
+    }
+
+    .card strong {
+      color: var(--text-primary);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      background: rgba(89, 138, 74, 0.15);
+      color: var(--bread-green);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 13px;
+      text-align: center;
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--bread-divider);
+    }
+
+    a { color: var(--bread-gold); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+
+    .lang { display: none; }
+    .lang.active { display: block; }
+  </style>
 </head>
 <body>
-<div class="container">
+  <div class="wrap">
+    <header>
+      <div class="logo">🍞</div>
+      <h1>BreadLog</h1>
+      <p class="subtitle" data-i18n="tagline">Your baking companion</p>
+    </header>
 
-  <div class="logo">
-    <h1>BreadLog</h1>
-    <p>YOUR BREAD JOURNAL</p>
-    <div class="divider"></div>
+    <div class="lang-switch" role="tablist">
+      <button type="button" data-lang="en" class="active">English</button>
+      <button type="button" data-lang="uk">Українська</button>
+      <button type="button" data-lang="es">Español</button>
+    </div>
+
+    <!-- ================= EN ================= -->
+    <section class="lang active" id="lang-en">
+      <div class="card">
+        <span class="badge">Privacy first</span>
+        <h2><span class="icon">🔒</span> Privacy Policy</h2>
+        <p>BreadLog is designed with a single privacy principle: <strong>your baking data stays on your device</strong>. This policy explains what BreadLog does and doesn't do with your information.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📱</span> Data we don't collect</h2>
+        <ul>
+          <li>We don't collect your name, email, or account.</li>
+          <li>We don't require a sign-up — the app works offline.</li>
+          <li>We don't use analytics, ad SDKs, or third-party trackers.</li>
+          <li>We don't send your recipes, photos, or timers to any server.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💾</span> What stays on your device</h2>
+        <ul>
+          <li><strong>Recipes, timers, starter feedings, bake logs, photos</strong> — stored locally with Apple's SwiftData and the iOS file system.</li>
+          <li><strong>App preferences</strong> (language, notifications, screen-awake) — stored in the standard iOS user defaults.</li>
+          <li><strong>Widget data</strong> — shared between the app and its widget through an App Group on your device only.</li>
+        </ul>
+        <p>If you delete BreadLog, all this data is removed with it.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📷</span> Camera &amp; microphone</h2>
+        <ul>
+          <li><strong>Camera</strong> is used only to overlay scoring patterns on your dough. Frames are processed on the fly and are never recorded or transmitted.</li>
+          <li><strong>Microphone &amp; speech recognition</strong> are used only for optional hands-free voice commands during a cooking session. Audio is processed by Apple's on-device speech recognizer and is not stored by BreadLog.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🔔</span> Notifications</h2>
+        <p>BreadLog schedules <strong>local notifications</strong> to let you know when a timer finishes. Notifications are handled entirely by iOS on your device — nothing is sent to a server.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💎</span> Premium purchases</h2>
+        <p>Premium subscriptions and lifetime purchases are processed by <strong>Apple's StoreKit</strong>. BreadLog only receives a signed receipt telling it which product you own — never your payment method or Apple ID details. All billing questions are handled by Apple in your Settings app.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">👶</span> Children</h2>
+        <p>BreadLog is safe for all ages and doesn't collect personal information from anyone, including children under 13.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">✉️</span> Contact</h2>
+        <p>Questions, requests, or bug reports? Write to <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📝</span> Changes to this policy</h2>
+        <p>If this policy ever changes, we'll update the effective date below and post the new version at this same address before the change takes effect.</p>
+      </div>
+
+      <p class="meta">Effective date: September 11, 2026 · BreadLog v1.2.6</p>
+    </section>
+
+    <!-- ================= UK ================= -->
+    <section class="lang" id="lang-uk">
+      <div class="card">
+        <span class="badge">Приватність передусім</span>
+        <h2><span class="icon">🔒</span> Політика приватності</h2>
+        <p>BreadLog побудовано на одному принципі приватності: <strong>твої дані залишаються на твоєму пристрої</strong>. У цій політиці описано, що BreadLog робить і чого не робить з твоєю інформацією.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📱</span> Що ми НЕ збираємо</h2>
+        <ul>
+          <li>Ми не збираємо твоє ім’я, email чи обліковий запис.</li>
+          <li>Реєстрація не потрібна — застосунок працює офлайн.</li>
+          <li>Не використовуємо аналітику, рекламні SDK чи сторонні трекери.</li>
+          <li>Не надсилаємо твої рецепти, фото чи таймери на жоден сервер.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💾</span> Що залишається на пристрої</h2>
+        <ul>
+          <li><strong>Рецепти, таймери, підживлення закваски, історія випікань, фото</strong> — зберігаються локально через Apple SwiftData та файлову систему iOS.</li>
+          <li><strong>Налаштування</strong> (мова, сповіщення, режим «екран не згасає») — у стандартному сховищі iOS UserDefaults.</li>
+          <li><strong>Дані віджета</strong> — спільні для застосунку та віджета через App Group виключно на твоєму пристрої.</li>
+        </ul>
+        <p>Якщо видалити BreadLog, усі ці дані видаляться разом із ним.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📷</span> Камера та мікрофон</h2>
+        <ul>
+          <li><strong>Камера</strong> використовується лише для накладання патернів надрізу на твоє тісто. Кадри обробляються «на льоту» і не зберігаються та не передаються.</li>
+          <li><strong>Мікрофон і розпізнавання мовлення</strong> — тільки для опційних голосових команд hands-free під час сесії випікання. Аудіо обробляється вбудованим розпізнавачем Apple на пристрої та не зберігається BreadLog.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🔔</span> Сповіщення</h2>
+        <p>BreadLog планує <strong>локальні сповіщення</strong>, щоб повідомити тебе про завершення таймера. Усе обробляється iOS на пристрої — жодних запитів на сервер.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💎</span> Преміум-покупки</h2>
+        <p>Підписки та довічні покупки обробляються <strong>Apple StoreKit</strong>. BreadLog отримує лише підписану квитанцію про наявність продукту — ніколи не бачить твій платіжний метод чи дані Apple ID. Усі питання щодо оплати вирішуються через Apple у налаштуваннях.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">👶</span> Діти</h2>
+        <p>BreadLog безпечний для будь-якого віку та не збирає персональних даних, зокрема від дітей до 13 років.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">✉️</span> Контакт</h2>
+        <p>Питання, побажання чи повідомлення про баги? Пиши на <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📝</span> Зміни політики</h2>
+        <p>Якщо ця політика колись зміниться, ми оновимо дату нижче та опублікуємо нову версію за цією ж адресою до того, як зміни наберуть чинності.</p>
+      </div>
+
+      <p class="meta">Дата набуття чинності: 11 вересня 2026 · BreadLog v1.2.6</p>
+    </section>
+
+    <!-- ================= ES ================= -->
+    <section class="lang" id="lang-es">
+      <div class="card">
+        <span class="badge">Privacidad primero</span>
+        <h2><span class="icon">🔒</span> Política de privacidad</h2>
+        <p>BreadLog está diseñado con un único principio de privacidad: <strong>tus datos de horneado se quedan en tu dispositivo</strong>. Esta política explica qué hace y qué no hace BreadLog con tu información.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📱</span> Datos que NO recopilamos</h2>
+        <ul>
+          <li>No recopilamos tu nombre, email ni cuenta.</li>
+          <li>No requiere registro — la app funciona sin conexión.</li>
+          <li>No usamos analíticas, SDK publicitarios ni rastreadores externos.</li>
+          <li>No enviamos tus recetas, fotos ni temporizadores a ningún servidor.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💾</span> Qué se queda en tu dispositivo</h2>
+        <ul>
+          <li><strong>Recetas, temporizadores, alimentaciones de masa madre, historial de horneado, fotos</strong> — se guardan localmente con SwiftData de Apple y el sistema de archivos de iOS.</li>
+          <li><strong>Preferencias</strong> (idioma, notificaciones, mantener pantalla activa) — en el almacenamiento estándar de iOS UserDefaults.</li>
+          <li><strong>Datos del widget</strong> — compartidos entre la app y el widget a través de un App Group únicamente en tu dispositivo.</li>
+        </ul>
+        <p>Si eliminas BreadLog, todos estos datos se borran con la app.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📷</span> Cámara y micrófono</h2>
+        <ul>
+          <li><strong>La cámara</strong> se usa solo para superponer patrones de corte sobre tu masa. Los fotogramas se procesan al vuelo y nunca se graban ni se transmiten.</li>
+          <li><strong>El micrófono y el reconocimiento de voz</strong> se usan solo para comandos manos libres opcionales durante una sesión de horneado. El audio se procesa con el reconocedor de voz local de Apple y BreadLog no lo almacena.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">🔔</span> Notificaciones</h2>
+        <p>BreadLog programa <strong>notificaciones locales</strong> para avisarte cuando termina un temporizador. Todo lo gestiona iOS en tu dispositivo — no se envía nada a un servidor.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">💎</span> Compras premium</h2>
+        <p>Las suscripciones premium y las compras únicas se procesan con <strong>StoreKit de Apple</strong>. BreadLog solo recibe un recibo firmado indicando qué producto tienes — nunca tu método de pago ni datos de Apple ID. Todas las cuestiones de facturación se gestionan desde los ajustes de Apple.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">👶</span> Menores</h2>
+        <p>BreadLog es seguro para todas las edades y no recopila información personal de nadie, incluidos menores de 13 años.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">✉️</span> Contacto</h2>
+        <p>¿Dudas, sugerencias o informes de errores? Escríbenos a <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
+      </div>
+
+      <div class="card">
+        <h2><span class="icon">📝</span> Cambios en esta política</h2>
+        <p>Si esta política cambia, actualizaremos la fecha de vigencia y publicaremos la nueva versión en la misma dirección antes de que entre en vigor.</p>
+      </div>
+
+      <p class="meta">Fecha de vigencia: 11 de septiembre de 2026 · BreadLog v1.2.6</p>
+    </section>
   </div>
 
-  <h1 style="font-size:1.6rem; text-align:center; margin-bottom:8px;">Privacy Policy</h1>
-  <p class="effective">Effective date: April 3, 2026</p>
+  <script>
+    const buttons = document.querySelectorAll('.lang-switch button');
+    const sections = document.querySelectorAll('.lang');
 
-  <h2>Overview</h2>
-  <p>BreadLog ("we", "our", or "the app") is a personal bread baking journal for iOS. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
+    function setLang(lang) {
+      buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      sections.forEach(s => s.classList.toggle('active', s.id === 'lang-' + lang));
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('breadlog-privacy-lang', lang); } catch (_) {}
+    }
 
-  <h2>Data We Collect</h2>
-  <p>BreadLog is designed with privacy in mind. We collect minimal data:</p>
-  <ul>
-    <li><strong>Recipes and steps</strong> — stored locally on your device using SwiftData.</li>
-    <li><strong>Photos</strong> — recipe photos you add are stored locally on your device only.</li>
-    <li><strong>Sourdough starter entries</strong> — stored locally on your device.</li>
-    <li><strong>Timer data</strong> — exists only during your session, never saved to any server.</li>
-  </ul>
+    buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
-  <h2>Data We Do NOT Collect</h2>
-  <ul>
-    <li>We do not collect your name, email, or any personal identifiers.</li>
-    <li>We do not use analytics or tracking tools.</li>
-    <li>We do not share any data with third parties.</li>
-    <li>We do not have a backend server — all data stays on your device.</li>
-    <li>We do not display advertisements.</li>
-  </ul>
-
-  <h2>Photo Library Access</h2>
-  <p>BreadLog requests access to your photo library only when you choose to add a photo to a recipe. Photos are stored locally on your device and are never uploaded anywhere.</p>
-
-  <h2>Notifications</h2>
-  <p>BreadLog may request permission to send local notifications to alert you when a baking timer finishes. These notifications are generated on-device and do not involve any external servers.</p>
-
-  <h2>iCloud (Optional)</h2>
-  <p>If you have iCloud enabled on your device, your data may be synced across your personal Apple devices via Apple's iCloud service. This sync is governed by Apple's own Privacy Policy at <a href="https://www.apple.com/privacy/" style="color:#C4943A;">apple.com/privacy</a>. We do not have access to your iCloud data.</p>
-
-  <h2>Children's Privacy</h2>
-  <p>BreadLog does not knowingly collect any information from children under 13. The app is rated 4+ and is safe for all ages.</p>
-
-  <h2>Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this page periodically.</p>
-
-  <div class="contact">
-    <h2 style="margin-top:0; border:none; padding:0; margin-bottom:8px;">Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-    <p style="margin-top:8px;"><strong>Email:</strong> <span style="color:#C4943A;">lelyakupina@gmail.com</span></p>
-  </div>
-
-</div>
-
-<footer>
-  © 2026 BreadLog. All rights reserved.
-</footer>
-
+    // Prefer saved choice, else device language, else en.
+    let initial = 'en';
+    try {
+      const saved = localStorage.getItem('breadlog-privacy-lang');
+      if (saved) initial = saved;
+    } catch (_) {}
+    if (!initial || initial === 'en') {
+      const nav = (navigator.language || 'en').slice(0, 2);
+      if (nav === 'uk' || nav === 'es') initial = nav;
+    }
+    setLang(initial);
+  </script>
 </body>
 </html>
