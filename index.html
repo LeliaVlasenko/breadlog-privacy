@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BreadLog — Privacy Policy</title>
-  <meta name="description" content="BreadLog Privacy Policy. Learn how BreadLog handles your data — spoiler: it all stays on your device.">
+  <meta name="description" content="BreadLog Privacy Policy. Learn about local storage and optional Dough Doctor photo analysis.">
   <style>
     :root {
       --bread-brown: #2b1a0d;
@@ -213,16 +213,16 @@
       <div class="card">
         <span class="badge">Privacy first</span>
         <h2><span class="icon">🔒</span> Privacy Policy</h2>
-        <p>BreadLog is designed with a single privacy principle: <strong>your baking data stays on your device</strong>. This policy explains what BreadLog does and doesn't do with your information.</p>
+        <p>BreadLog keeps your baking records on your device. The guided Dough Doctor questions work offline. Optional Premium photo analysis requires an internet connection.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📱</span> Data we don't collect</h2>
         <ul>
-          <li>We don't collect your name, email, or account.</li>
-          <li>We don't require a sign-up — the app works offline.</li>
+          <li>BreadLog does not require your name or email to use the app.</li>
+          <li>You can use BreadLog without an account.</li>
           <li>We don't use analytics, ad SDKs, or third-party trackers.</li>
-          <li>We don't send your recipes, photos, or timers to any server.</li>
+          <li>Dough Doctor only receives the photo and note you choose to send, along with the app language. It does not access your saved recipes or timers.</li>
         </ul>
       </div>
 
@@ -233,13 +233,20 @@
           <li><strong>App preferences</strong> (language, notifications, screen-awake) — stored in the standard iOS user defaults.</li>
           <li><strong>Widget data</strong> — shared between the app and its widget through an App Group on your device only.</li>
         </ul>
-        <p>If you delete BreadLog, all this data is removed with it.</p>
+        <p>The app creates a separate copy of the selected photo for analysis.</p>
+      </div>
+
+      <div class="card">
+        <h2>Dough Doctor photo analysis</h2>
+        <p>When you confirm “Send photo”, BreadLog sends a resized JPEG without GPS metadata, your optional note and the app language through Cloudflare to Anthropic. Claude uses this information to describe the image and suggest improvements. The request does not include an account or subscription ID. Avoid including people or personal details in photos and notes.</p>
+        <p>Cloudflare processes network information such as your IP address to route and protect the request. BreadLog does not use this content for advertising or tracking.</p>
+        <p>Deleting the app removes local records. It does not erase requests already sent to service providers. Anthropic normally deletes API inputs and outputs within 30 days, subject to the exceptions in its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">retention policy</a>.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📷</span> Camera &amp; microphone</h2>
         <ul>
-          <li><strong>Camera</strong> is used only to overlay scoring patterns on your dough. Frames are processed on the fly and are never recorded or transmitted.</li>
+          <li>You can use the camera to preview scoring patterns, take recipe photos or photograph bread, dough or starter for Dough Doctor. Choosing a photo or opening the preview does not send it for analysis.</li>
           <li><strong>Microphone &amp; speech recognition</strong> are used only for optional hands-free voice commands during a cooking session. Audio is processed by Apple's on-device speech recognizer and is not stored by BreadLog.</li>
         </ul>
       </div>
@@ -256,7 +263,7 @@
 
       <div class="card">
         <h2><span class="icon">👶</span> Children</h2>
-        <p>BreadLog is safe for all ages and doesn't collect personal information from anyone, including children under 13.</p>
+        <p>Avoid sending photos of children or their personal information. If a child has shared personal information, please contact us using the email below.</p>
       </div>
 
       <div class="card">
@@ -269,7 +276,7 @@
         <p>If this policy ever changes, we'll update the effective date below and post the new version at this same address before the change takes effect.</p>
       </div>
 
-      <p class="meta">Effective date: September 11, 2026 · BreadLog v1.2.6</p>
+        <p class="meta">Effective December 19, 2026</p>
     </section>
 
     <!-- ================= UK ================= -->
@@ -277,16 +284,16 @@
       <div class="card">
         <span class="badge">Приватність передусім</span>
         <h2><span class="icon">🔒</span> Політика приватності</h2>
-        <p>BreadLog побудовано на одному принципі приватності: <strong>твої дані залишаються на твоєму пристрої</strong>. У цій політиці описано, що BreadLog робить і чого не робить з твоєю інформацією.</p>
+        <p>BreadLog зберігає записи про випічку на пристрої. Діагностика за запитаннями працює офлайн. Для аналізу фото в Premium потрібен інтернет.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📱</span> Що ми НЕ збираємо</h2>
         <ul>
-          <li>Ми не збираємо твоє ім’я, email чи обліковий запис.</li>
-          <li>Реєстрація не потрібна — застосунок працює офлайн.</li>
+          <li>Для роботи із застосунком не потрібно вказувати ім’я чи електронну адресу.</li>
+          <li>BreadLog працює без реєстрації.</li>
           <li>Не використовуємо аналітику, рекламні SDK чи сторонні трекери.</li>
-          <li>Не надсилаємо твої рецепти, фото чи таймери на жоден сервер.</li>
+          <li>Dough Doctor отримує лише вибране фото, додану примітку й мову застосунку. Збережені рецепти й таймери не передаються.</li>
         </ul>
       </div>
 
@@ -297,13 +304,20 @@
           <li><strong>Налаштування</strong> (мова, сповіщення, режим «екран не згасає») — у стандартному сховищі iOS UserDefaults.</li>
           <li><strong>Дані віджета</strong> — спільні для застосунку та віджета через App Group виключно на твоєму пристрої.</li>
         </ul>
-        <p>Якщо видалити BreadLog, усі ці дані видаляться разом із ним.</p>
+        <p>Для аналізу застосунок створює окрему копію вибраного фото.</p>
+      </div>
+
+      <div class="card">
+        <h2>Аналіз фото в Dough Doctor</h2>
+        <p>Коли ти підтверджуєш дію «Надіслати фото», BreadLog через Cloudflare передає до Anthropic зменшене фото у форматі JPEG без GPS-метаданих, примітку, якщо її додано, і мову застосунку. Claude описує зображення та пропонує поради. Запит не містить ідентифікатора облікового запису чи підписки. Уникай фото з людьми й особистих даних у кадрі або примітці.</p>
+        <p>Cloudflare обробляє мережеві дані, зокрема IP-адресу, для передавання й захисту запиту. BreadLog не використовує цей вміст для реклами чи відстеження.</p>
+        <p>Видалення застосунку стирає локальні записи. Уже надіслані запити залишаються у постачальників послуг до завершення строку зберігання. Anthropic зазвичай видаляє запити до API та відповіді протягом 30 днів. Винятки описано в <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">політиці зберігання даних</a>.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📷</span> Камера та мікрофон</h2>
         <ul>
-          <li><strong>Камера</strong> використовується лише для накладання патернів надрізу на твоє тісто. Кадри обробляються «на льоту» і не зберігаються та не передаються.</li>
+          <li>Камера дає змогу приміряти візерунки надрізів, додавати фото до рецептів або фотографувати хліб, тісто чи закваску для Dough Doctor. Під час вибору й попереднього перегляду фото не надсилається на аналіз.</li>
           <li><strong>Мікрофон і розпізнавання мовлення</strong> — тільки для опційних голосових команд hands-free під час сесії випікання. Аудіо обробляється вбудованим розпізнавачем Apple на пристрої та не зберігається BreadLog.</li>
         </ul>
       </div>
@@ -320,7 +334,7 @@
 
       <div class="card">
         <h2><span class="icon">👶</span> Діти</h2>
-        <p>BreadLog безпечний для будь-якого віку та не збирає персональних даних, зокрема від дітей до 13 років.</p>
+        <p>Не надсилай фото дітей або їхні особисті дані. Якщо дитина надіслала особисті дані, напиши нам на адресу нижче.</p>
       </div>
 
       <div class="card">
@@ -333,7 +347,7 @@
         <p>Якщо ця політика колись зміниться, ми оновимо дату нижче та опублікуємо нову версію за цією ж адресою до того, як зміни наберуть чинності.</p>
       </div>
 
-      <p class="meta">Дата набуття чинності: 11 вересня 2026 · BreadLog v1.2.6</p>
+        <p class="meta">Чинна з 19 грудня 2026 року</p>
     </section>
 
     <!-- ================= ES ================= -->
@@ -341,16 +355,16 @@
       <div class="card">
         <span class="badge">Privacidad primero</span>
         <h2><span class="icon">🔒</span> Política de privacidad</h2>
-        <p>BreadLog está diseñado con un único principio de privacidad: <strong>tus datos de horneado se quedan en tu dispositivo</strong>. Esta política explica qué hace y qué no hace BreadLog con tu información.</p>
+        <p>BreadLog guarda tus registros de panadería en el dispositivo. El cuestionario de Dough Doctor funciona sin conexión. El análisis opcional de fotos de Premium requiere conexión a internet.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📱</span> Datos que NO recopilamos</h2>
         <ul>
-          <li>No recopilamos tu nombre, email ni cuenta.</li>
-          <li>No requiere registro — la app funciona sin conexión.</li>
+          <li>No necesitas indicar tu nombre ni tu correo para usar la app.</li>
+          <li>Puedes usar BreadLog sin registrarte.</li>
           <li>No usamos analíticas, SDK publicitarios ni rastreadores externos.</li>
-          <li>No enviamos tus recetas, fotos ni temporizadores a ningún servidor.</li>
+          <li>Dough Doctor solo recibe la foto y la nota que decides enviar, junto con el idioma de la app. No accede a tus recetas ni a tus temporizadores.</li>
         </ul>
       </div>
 
@@ -361,13 +375,20 @@
           <li><strong>Preferencias</strong> (idioma, notificaciones, mantener pantalla activa) — en el almacenamiento estándar de iOS UserDefaults.</li>
           <li><strong>Datos del widget</strong> — compartidos entre la app y el widget a través de un App Group únicamente en tu dispositivo.</li>
         </ul>
-        <p>Si eliminas BreadLog, todos estos datos se borran con la app.</p>
+        <p>Para el análisis, la app crea una copia de la foto seleccionada.</p>
+      </div>
+
+      <div class="card">
+        <h2>Análisis de fotos con Dough Doctor</h2>
+        <p>Cuando confirmas «Enviar foto», BreadLog envía a Anthropic a través de Cloudflare una imagen JPEG de tamaño reducido sin metadatos GPS, la nota opcional y el idioma de la app. Claude describe la imagen y propone mejoras. La solicitud no incluye identificadores de cuenta ni de suscripción. Evita incluir personas o datos personales en las fotos y las notas.</p>
+        <p>Cloudflare procesa datos de red, como tu dirección IP, para enviar y proteger la solicitud. BreadLog no usa este contenido con fines publicitarios ni de seguimiento.</p>
+        <p>Eliminar la app borra los registros locales. Las solicitudes ya enviadas a los proveedores se conservan según sus plazos de retención. Anthropic suele eliminar las solicitudes y respuestas de la API en un plazo de 30 días, con las excepciones descritas en su <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">política de conservación de datos</a>.</p>
       </div>
 
       <div class="card">
         <h2><span class="icon">📷</span> Cámara y micrófono</h2>
         <ul>
-          <li><strong>La cámara</strong> se usa solo para superponer patrones de corte sobre tu masa. Los fotogramas se procesan al vuelo y nunca se graban ni se transmiten.</li>
+          <li>Puedes usar la cámara para previsualizar patrones de greñado, añadir fotos a las recetas o fotografiar pan, masa o masa madre para Dough Doctor. La foto no se envía al seleccionarla ni al previsualizarla.</li>
           <li><strong>El micrófono y el reconocimiento de voz</strong> se usan solo para comandos manos libres opcionales durante una sesión de horneado. El audio se procesa con el reconocedor de voz local de Apple y BreadLog no lo almacena.</li>
         </ul>
       </div>
@@ -384,7 +405,7 @@
 
       <div class="card">
         <h2><span class="icon">👶</span> Menores</h2>
-        <p>BreadLog es seguro para todas las edades y no recopila información personal de nadie, incluidos menores de 13 años.</p>
+        <p>Evita enviar fotos o datos personales de menores. Si un menor ha compartido información personal, escríbenos a la dirección que aparece a continuación.</p>
       </div>
 
       <div class="card">
@@ -397,7 +418,7 @@
         <p>Si esta política cambia, actualizaremos la fecha de vigencia y publicaremos la nueva versión en la misma dirección antes de que entre en vigor.</p>
       </div>
 
-      <p class="meta">Fecha de vigencia: 11 de septiembre de 2026 · BreadLog v1.2.6</p>
+        <p class="meta">Vigente desde el 19 de diciembre de 2026</p>
     </section>
   </div>
 
