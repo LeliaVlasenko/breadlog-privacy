@@ -5,34 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BreadLog — Privacy Policy</title>
   <meta name="description" content="BreadLog Privacy Policy. Learn about local storage and optional Dough Doctor photo analysis.">
+  <link rel="icon" type="image/png" href="breadlog.png">
+  <link rel="apple-touch-icon" href="breadlog.png">
   <style>
     :root {
-      --bread-brown: #2b1a0d;
-      --bread-warm: #fdf7e8;
-      --bread-tan: #e8dbc9;
-      --bread-surface: #fffcf5;
-      --bread-chrome: #f7efe0;
-      --bread-divider: #e0d1bd;
-      --bread-gold: #c4993d;
-      --bread-green: #598a4a;
-      --text-primary: #2b1a0d;
-      --text-secondary: #664a2e;
-      --text-muted: #786147;
+      --bread-brown: #A4440C;
+      --bread-warm: #FFFAF2;
+      --bread-tan: #F2DFC5;
+      --bread-surface: #FFFCF6;
+      --bread-chrome: #F7EAD9;
+      --bread-divider: #E9D1B3;
+      --bread-gold: #AD4E0B;
+      --bread-green: #487538;
+      --text-primary: #1C1009;
+      --text-secondary: #803D13;
+      --text-muted: #765D49;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bread-brown: #f0e3cf;
-        --bread-warm: #141210;
-        --bread-tan: #47403a;
-        --bread-surface: #26221c;
-        --bread-chrome: #322c26;
-        --bread-divider: #51463c;
-        --bread-gold: #e0b861;
-        --bread-green: #94c580;
-        --text-primary: #f5ebda;
-        --text-secondary: #e0d1bd;
-        --text-muted: #c7b6a1;
+        --bread-brown: #FFC47A;
+        --bread-warm: #211712;
+        --bread-tan: #60432F;
+        --bread-surface: #302018;
+        --bread-chrome: #422C1E;
+        --bread-divider: #705038;
+        --bread-gold: #FFB75E;
+        --bread-green: #94C480;
+        --text-primary: #FFF4DF;
+        --text-secondary: #FFD39B;
+        --text-muted: #DFBFA5;
       }
     }
 
@@ -43,7 +45,7 @@
       padding: 0;
       background-color: var(--bread-warm);
       color: var(--text-primary);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
       font-size: 16px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -52,29 +54,21 @@
     .wrap {
       max-width: 720px;
       margin: 0 auto;
-      padding: 40px 20px 80px;
+      padding: 32px 16px 64px;
     }
 
     header {
       text-align: center;
-      margin-bottom: 32px;
+      margin-bottom: 20px;
     }
 
     .logo {
-      width: 88px;
-      height: 88px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, var(--bread-gold) 0%, #a67a2c 100%);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 44px;
-      margin-bottom: 16px;
-      box-shadow: 0 6px 20px rgba(43, 26, 13, 0.12);
+      display: block;
+      margin: 0 auto 12px;
+      border-radius: 23%;
     }
 
     h1 {
-      font-family: "New York", "Georgia", "Times New Roman", serif;
       font-size: 34px;
       line-height: 1.15;
       margin: 0 0 8px;
@@ -92,14 +86,16 @@
       display: flex;
       justify-content: center;
       gap: 6px;
-      margin: 24px 0 32px;
+      margin: 0 0 22px;
+      flex-wrap: wrap;
     }
 
     .lang-switch button {
       background: var(--bread-surface);
       border: 1.5px solid var(--bread-divider);
       color: var(--text-secondary);
-      padding: 8px 16px;
+      padding: 8px clamp(8px, 3vw, 16px);
+      min-height: 44px;
       border-radius: 999px;
       font-size: 14px;
       font-weight: 600;
@@ -123,14 +119,14 @@
       background: var(--bread-surface);
       border: 1px solid var(--bread-tan);
       border-radius: 16px;
-      padding: 28px;
+      padding: clamp(16px, 4vw, 26px);
       margin-bottom: 16px;
-      box-shadow: 0 2px 12px rgba(43, 26, 13, 0.04);
+      overflow-wrap: anywhere;
     }
 
     .card h2 {
-      font-family: "New York", "Georgia", serif;
-      font-size: 22px;
+      font-size: 1.25rem;
+      line-height: 1.25;
       margin: 0 0 12px;
       color: var(--text-primary);
       display: flex;
@@ -138,16 +134,24 @@
       gap: 10px;
     }
 
-    .card h2 .icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: rgba(196, 153, 61, 0.15);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
+    .card:first-child {
+      background: linear-gradient(120deg, var(--bread-chrome), var(--bread-surface));
+      border-color: var(--bread-divider);
     }
+
+    .icon {
+      width: 1em;
+      height: 1em;
+      flex: none;
+      color: var(--bread-brown);
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    :focus-visible { outline: 3px solid var(--bread-gold); outline-offset: 3px; }
 
     .card p, .card li {
       color: var(--text-secondary);
@@ -170,7 +174,7 @@
     .badge {
       display: inline-block;
       padding: 4px 10px;
-      background: rgba(89, 138, 74, 0.15);
+      background: var(--bread-surface);
       color: var(--bread-green);
       border-radius: 999px;
       font-size: 13px;
@@ -187,7 +191,7 @@
       border-top: 1px solid var(--bread-divider);
     }
 
-    a { color: var(--bread-gold); text-decoration: none; font-weight: 600; }
+    a { color: var(--bread-gold); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
     a:hover { text-decoration: underline; }
 
     .lang { display: none; }
@@ -195,14 +199,28 @@
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="i-lock" d="M7 10V7a5 5 0 0 1 10 0v3 M6 10h12q2 0 2 2v8q0 2-2 2H6q-2 0-2-2v-8q0-2 2-2 M12 15v2"/>
+      <path id="i-shield" d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6"/>
+      <path id="i-phone" d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2 M11 18h2"/>
+      <path id="i-doctor" d="M6 3H4v5a5 5 0 0 0 10 0V3h-2 M9 13v3a5 5 0 0 0 10 0v-3 M19 13a2.5 2.5 0 1 1 0-5 2.5 2.5 0 1 1 0 5"/>
+      <path id="i-camera" d="M4 7h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2 M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/>
+      <path id="i-bell" d="M12 2v2 M5 11a7 7 0 0 1 14 0q0 4 2 6H3q2-2 2-6 M10 20q2 3 4 0"/>
+      <path id="i-crown" d="M2 6l5 5 5-8 5 8 5-5-3 11H5Z M6 21h12"/>
+      <path id="i-people" d="M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M2 21a8 7 0 0 1 16 0 M17 4q6 4 0 7 M19 15q3 2 3 6"/>
+      <path id="i-mail" d="M4 5h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V7q0-2 2-2 M3 7l9 7 9-7"/>
+      <path id="i-page" d="M5 2h9l5 5v15H5Z M14 2v6h5 M9 12h6 M9 16h4"/>
+    </defs>
+  </svg>
   <div class="wrap">
     <header>
-      <div class="logo">🍞</div>
+      <img class="logo" src="breadlog.png" width="84" height="84" alt="">
       <h1>BreadLog</h1>
       <p class="subtitle" data-i18n="tagline">Your baking companion</p>
     </header>
 
-    <div class="lang-switch" role="tablist">
+    <div class="lang-switch" role="group">
       <button type="button" data-lang="en" class="active">English</button>
       <button type="button" data-lang="uk">Українська</button>
       <button type="button" data-lang="es">Español</button>
@@ -212,12 +230,12 @@
     <section class="lang active" id="lang-en">
       <div class="card">
         <span class="badge">Privacy first</span>
-        <h2><span class="icon">🔒</span> Privacy Policy</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg> Privacy Policy</h2>
         <p>BreadLog keeps your baking records on your device. The guided Dough Doctor questions work offline. Optional Premium photo analysis requires an internet connection.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📱</span> Data we don't collect</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg> Data we don't collect</h2>
         <ul>
           <li>BreadLog does not require your name or email to use the app.</li>
           <li>You can use BreadLog without an account.</li>
@@ -227,7 +245,7 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">💾</span> What stays on your device</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg> What stays on your device</h2>
         <ul>
           <li><strong>Recipes, timers, starter feedings, bake logs, photos</strong> — stored locally with Apple's SwiftData and the iOS file system.</li>
           <li><strong>App preferences</strong> (language, notifications, screen-awake) — stored in the standard iOS user defaults.</li>
@@ -237,14 +255,14 @@
       </div>
 
       <div class="card">
-        <h2>Dough Doctor photo analysis</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doctor"/></svg> Dough Doctor photo analysis</h2>
         <p>When you confirm “Send photo”, BreadLog sends a resized JPEG without GPS metadata, your optional note and the app language through Cloudflare to Anthropic. Claude uses this information to describe the image and suggest improvements. The request does not include an account or subscription ID. Avoid including people or personal details in photos and notes.</p>
         <p>Cloudflare processes network information such as your IP address to route and protect the request. BreadLog does not use this content for advertising or tracking.</p>
         <p>Deleting the app removes local records. It does not erase requests already sent to service providers. Anthropic normally deletes API inputs and outputs within 30 days, subject to the exceptions in its <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">retention policy</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📷</span> Camera &amp; microphone</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg> Camera &amp; microphone</h2>
         <ul>
           <li>You can use the camera to preview scoring patterns, take recipe photos or photograph bread, dough or starter for Dough Doctor. Choosing a photo or opening the preview does not send it for analysis.</li>
           <li><strong>Microphone &amp; speech recognition</strong> are used only for optional hands-free voice commands during a cooking session. Audio is processed by Apple's on-device speech recognizer and is not stored by BreadLog.</li>
@@ -252,27 +270,27 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">🔔</span> Notifications</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bell"/></svg> Notifications</h2>
         <p>BreadLog schedules <strong>local notifications</strong> to let you know when a timer finishes. Notifications are handled entirely by iOS on your device — nothing is sent to a server.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">💎</span> Premium purchases</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-crown"/></svg> Premium purchases</h2>
         <p>Premium subscriptions and lifetime purchases are processed by <strong>Apple's StoreKit</strong>. BreadLog only receives a signed receipt telling it which product you own — never your payment method or Apple ID details. All billing questions are handled by Apple in your Settings app.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">👶</span> Children</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg> Children</h2>
         <p>Avoid sending photos of children or their personal information. If a child has shared personal information, please contact us using the email below.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">✉️</span> Contact</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg> Contact</h2>
         <p>Questions, requests, or bug reports? Write to <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📝</span> Changes to this policy</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page"/></svg> Changes to this policy</h2>
         <p>If this policy ever changes, we'll update the effective date below and post the new version at this same address before the change takes effect.</p>
       </div>
 
@@ -283,12 +301,12 @@
     <section class="lang" id="lang-uk">
       <div class="card">
         <span class="badge">Приватність передусім</span>
-        <h2><span class="icon">🔒</span> Політика приватності</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg> Політика приватності</h2>
         <p>BreadLog зберігає записи про випічку на пристрої. Діагностика за запитаннями працює офлайн. Для аналізу фото в Premium потрібен інтернет.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📱</span> Що ми НЕ збираємо</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg> Що ми НЕ збираємо</h2>
         <ul>
           <li>Для роботи із застосунком не потрібно вказувати ім’я чи електронну адресу.</li>
           <li>BreadLog працює без реєстрації.</li>
@@ -298,7 +316,7 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">💾</span> Що залишається на пристрої</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg> Що залишається на пристрої</h2>
         <ul>
           <li><strong>Рецепти, таймери, підживлення закваски, історія випікань, фото</strong> — зберігаються локально через Apple SwiftData та файлову систему iOS.</li>
           <li><strong>Налаштування</strong> (мова, сповіщення, режим «екран не згасає») — у стандартному сховищі iOS UserDefaults.</li>
@@ -308,14 +326,14 @@
       </div>
 
       <div class="card">
-        <h2>Аналіз фото в Dough Doctor</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doctor"/></svg> Аналіз фото в Dough Doctor</h2>
         <p>Коли ти підтверджуєш дію «Надіслати фото», BreadLog через Cloudflare передає до Anthropic зменшене фото у форматі JPEG без GPS-метаданих, примітку, якщо її додано, і мову застосунку. Claude описує зображення та пропонує поради. Запит не містить ідентифікатора облікового запису чи підписки. Уникай фото з людьми й особистих даних у кадрі або примітці.</p>
         <p>Cloudflare обробляє мережеві дані, зокрема IP-адресу, для передавання й захисту запиту. BreadLog не використовує цей вміст для реклами чи відстеження.</p>
         <p>Видалення застосунку стирає локальні записи. Уже надіслані запити залишаються у постачальників послуг до завершення строку зберігання. Anthropic зазвичай видаляє запити до API та відповіді протягом 30 днів. Винятки описано в <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">політиці зберігання даних</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📷</span> Камера та мікрофон</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg> Камера та мікрофон</h2>
         <ul>
           <li>Камера дає змогу приміряти візерунки надрізів, додавати фото до рецептів або фотографувати хліб, тісто чи закваску для Dough Doctor. Під час вибору й попереднього перегляду фото не надсилається на аналіз.</li>
           <li><strong>Мікрофон і розпізнавання мовлення</strong> — тільки для опційних голосових команд hands-free під час сесії випікання. Аудіо обробляється вбудованим розпізнавачем Apple на пристрої та не зберігається BreadLog.</li>
@@ -323,27 +341,27 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">🔔</span> Сповіщення</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bell"/></svg> Сповіщення</h2>
         <p>BreadLog планує <strong>локальні сповіщення</strong>, щоб повідомити тебе про завершення таймера. Усе обробляється iOS на пристрої — жодних запитів на сервер.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">💎</span> Преміум-покупки</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-crown"/></svg> Преміум-покупки</h2>
         <p>Підписки та довічні покупки обробляються <strong>Apple StoreKit</strong>. BreadLog отримує лише підписану квитанцію про наявність продукту — ніколи не бачить твій платіжний метод чи дані Apple ID. Усі питання щодо оплати вирішуються через Apple у налаштуваннях.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">👶</span> Діти</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg> Діти</h2>
         <p>Не надсилай фото дітей або їхні особисті дані. Якщо дитина надіслала особисті дані, напиши нам на адресу нижче.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">✉️</span> Контакт</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg> Контакт</h2>
         <p>Питання, побажання чи повідомлення про баги? Пиши на <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📝</span> Зміни політики</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page"/></svg> Зміни політики</h2>
         <p>Якщо ця політика колись зміниться, ми оновимо дату нижче та опублікуємо нову версію за цією ж адресою до того, як зміни наберуть чинності.</p>
       </div>
 
@@ -354,12 +372,12 @@
     <section class="lang" id="lang-es">
       <div class="card">
         <span class="badge">Privacidad primero</span>
-        <h2><span class="icon">🔒</span> Política de privacidad</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg> Política de privacidad</h2>
         <p>BreadLog guarda tus registros de panadería en el dispositivo. El cuestionario de Dough Doctor funciona sin conexión. El análisis opcional de fotos de Premium requiere conexión a internet.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📱</span> Datos que NO recopilamos</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg> Datos que NO recopilamos</h2>
         <ul>
           <li>No necesitas indicar tu nombre ni tu correo para usar la app.</li>
           <li>Puedes usar BreadLog sin registrarte.</li>
@@ -369,7 +387,7 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">💾</span> Qué se queda en tu dispositivo</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg> Qué se queda en tu dispositivo</h2>
         <ul>
           <li><strong>Recetas, temporizadores, alimentaciones de masa madre, historial de horneado, fotos</strong> — se guardan localmente con SwiftData de Apple y el sistema de archivos de iOS.</li>
           <li><strong>Preferencias</strong> (idioma, notificaciones, mantener pantalla activa) — en el almacenamiento estándar de iOS UserDefaults.</li>
@@ -379,14 +397,14 @@
       </div>
 
       <div class="card">
-        <h2>Análisis de fotos con Dough Doctor</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doctor"/></svg> Análisis de fotos con Dough Doctor</h2>
         <p>Cuando confirmas «Enviar foto», BreadLog envía a Anthropic a través de Cloudflare una imagen JPEG de tamaño reducido sin metadatos GPS, la nota opcional y el idioma de la app. Claude describe la imagen y propone mejoras. La solicitud no incluye identificadores de cuenta ni de suscripción. Evita incluir personas o datos personales en las fotos y las notas.</p>
         <p>Cloudflare procesa datos de red, como tu dirección IP, para enviar y proteger la solicitud. BreadLog no usa este contenido con fines publicitarios ni de seguimiento.</p>
         <p>Eliminar la app borra los registros locales. Las solicitudes ya enviadas a los proveedores se conservan según sus plazos de retención. Anthropic suele eliminar las solicitudes y respuestas de la API en un plazo de 30 días, con las excepciones descritas en su <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">política de conservación de datos</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📷</span> Cámara y micrófono</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg> Cámara y micrófono</h2>
         <ul>
           <li>Puedes usar la cámara para previsualizar patrones de greñado, añadir fotos a las recetas o fotografiar pan, masa o masa madre para Dough Doctor. La foto no se envía al seleccionarla ni al previsualizarla.</li>
           <li><strong>El micrófono y el reconocimiento de voz</strong> se usan solo para comandos manos libres opcionales durante una sesión de horneado. El audio se procesa con el reconocedor de voz local de Apple y BreadLog no lo almacena.</li>
@@ -394,27 +412,27 @@
       </div>
 
       <div class="card">
-        <h2><span class="icon">🔔</span> Notificaciones</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bell"/></svg> Notificaciones</h2>
         <p>BreadLog programa <strong>notificaciones locales</strong> para avisarte cuando termina un temporizador. Todo lo gestiona iOS en tu dispositivo — no se envía nada a un servidor.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">💎</span> Compras premium</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-crown"/></svg> Compras premium</h2>
         <p>Las suscripciones premium y las compras únicas se procesan con <strong>StoreKit de Apple</strong>. BreadLog solo recibe un recibo firmado indicando qué producto tienes — nunca tu método de pago ni datos de Apple ID. Todas las cuestiones de facturación se gestionan desde los ajustes de Apple.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">👶</span> Menores</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg> Menores</h2>
         <p>Evita enviar fotos o datos personales de menores. Si un menor ha compartido información personal, escríbenos a la dirección que aparece a continuación.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">✉️</span> Contacto</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg> Contacto</h2>
         <p>¿Dudas, sugerencias o informes de errores? Escríbenos a <a href="mailto:lelyakupina@gmail.com">lelyakupina@gmail.com</a>.</p>
       </div>
 
       <div class="card">
-        <h2><span class="icon">📝</span> Cambios en esta política</h2>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-page"/></svg> Cambios en esta política</h2>
         <p>Si esta política cambia, actualizaremos la fecha de vigencia y publicaremos la nueva versión en la misma dirección antes de que entre en vigor.</p>
       </div>
 
@@ -427,7 +445,10 @@
     const sections = document.querySelectorAll('.lang');
 
     function setLang(lang) {
-      buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      buttons.forEach(b => {
+        b.classList.toggle('active', b.dataset.lang === lang);
+        b.setAttribute('aria-pressed', b.dataset.lang === lang);
+      });
       sections.forEach(s => s.classList.toggle('active', s.id === 'lang-' + lang));
       document.documentElement.lang = lang;
       try { localStorage.setItem('breadlog-privacy-lang', lang); } catch (_) {}
